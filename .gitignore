@@ -15,3 +15,7 @@
 local.properties
 *.log
 tags
+
+# Android Studio regenerates the CalcLocal dependency index on Gradle sync.
+/CalcLocal/.idea/libraries/
+/CalcLocal/.idea/caches/
